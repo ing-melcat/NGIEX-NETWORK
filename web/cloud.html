@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGIEX CLOUD — Servidores para Juegos, VPS y Nube</title>
+  <meta
+    name="description"
+    content="NGIEX CLOUD: Servidores rápidos sin lag para FiveM, Minecraft, Rust y Assetto Corsa, VPS y servidores dedicados con protección contra ataques."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/ngiex-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="portal.css?v=13" />
+</head>
+<body>
+  <div id="app-shell">
+    <div class="view-layer view-current view-division" data-view="cloud">
+      <!-- Compact Single-Row Navbar -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="index.html" class="portal-back" data-transition="return-from-cloud" aria-label="Volver al menú principal de NGIEX NETWORKS">
+          &larr; NGIEX
+        </a>
+        <a href="#top" class="division-wordmark" aria-current="page" aria-label="NGIEX CLOUD">
+          <span aria-hidden="true">NGIE<span class="sliced-x">X</span></span>
+          <span class="division-sub" aria-hidden="true">CLOUD</span>
+        </a>
+      </div>
+
+      <nav class="nav-desktop" aria-label="Navegación NGIEX CLOUD">
+        <a href="#servicios">Servicios</a>
+        <a href="#planes">Planes</a>
+        <a href="#proceso">Cómo funciona</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="customs.html" class="nav-switch" data-transition="push-left">Customs &rarr;</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#cotizar" class="btn btn-primary btn-sm">Cotizar</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="index.html" class="mobile-link" data-transition="return-from-cloud">&larr; Volver al menú principal</a>
+        <a href="#servicios" class="mobile-link">Servicios</a>
+        <a href="#planes" class="mobile-link">Planes y precios</a>
+        <a href="#proceso" class="mobile-link">Cómo funciona</a>
+        <a href="#preguntas" class="mobile-link">Preguntas frecuentes</a>
+        <a href="customs.html" class="mobile-link" data-transition="push-left">Ir a NGIEX CUSTOMS &rarr;</a>
+        <a href="#cotizar" class="btn btn-primary mobile-cta">Cotizar servidor</a>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- Hero NGIEX CLOUD -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid hero-split">
+          <div class="hero-main">
+            <h1 class="hero-title">Servidores rápidos para tus juegos y proyectos.</h1>
+            <p class="hero-subtitle">
+              Infraestructura en línea 24/7 sin lag ni sobreventa para comunidades gaming, bots, webs y apps.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#planes" class="btn btn-primary">Ver planes &rarr;</a>
+              <a href="#cotizar" class="btn btn-outline">Cotizar</a>
+            </div>
+
+            <dl class="hero-mini-specs" aria-label="Ventajas principales">
+              <div>
+                <dt>Disponibilidad</dt>
+                <dd>En línea 24/7</dd>
+              </div>
+              <div>
+                <dt>Conexión</dt>
+                <dd>Sin lag · Global</dd>
+              </div>
+              <div>
+                <dt>Seguridad</dt>
+                <dd>Protección Anti-DDoS</dd>
+              </div>
+              <div>
+                <dt>Despliegue</dt>
+                <dd>Activación rápida</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-media-card">
+            <img
+              src="assets/hero-cloud-hardware.jpg"
+              alt="Servidores rack de alto rendimiento NGIEX CLOUD"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios Cloud -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Qué alojamos</h2>
+          </div>
+        </div>
+
+        <div class="services-3-grid">
+          <article class="cap-card reveal">
+            <span class="cap-num">01</span>
+            <h3>Servidores de Videojuegos</h3>
+            <p>
+              Potencia real en procesador para jugar sin tirones en hora pico con mods o muchos jugadores.
+            </p>
+            <span class="cap-spec">FiveM · Minecraft · Rust · Assetto Corsa</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <span class="cap-num">02</span>
+            <h3>VPS y Dedicados</h3>
+            <p>
+              Servidores privados con almacenamiento veloz para tus páginas web, bots de Discord y bases de datos.
+            </p>
+            <span class="cap-spec">Linux · Docker · Windows</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <span class="cap-num">03</span>
+            <h3>Cloud Administrada</h3>
+            <p>
+              Nosotros nos encargamos de instalar, proteger, respaldar y mantener tu infraestructura siempre al día.
+            </p>
+            <span class="cap-spec">Soporte directo · Respaldos</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 3D Scrollytelling -->
+    <section class="section scrolly-section" id="experiencia-3d" data-scrolly-mode="cloud">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Tu servidor por dentro</h2>
+          </div>
+        </div>
+
+        <div class="scrolly-layout">
+          <div class="scrolly-steps">
+            <article class="scrolly-step is-active">
+              <span class="scrolly-step-num">01 · Núcleo</span>
+              <h3>Potencia física dedicada</h3>
+              <p>Servidores reales con procesador rápido y memoria exclusiva para tu comunidad, sin compartir recursos con extraños.</p>
+            </article>
+            <article class="scrolly-step">
+              <span class="scrolly-step-num">02 · Velocidad</span>
+              <h3>Carga instantánea</h3>
+              <p>Discos rápidos que abren mapas grandes, mods pesados y bases de datos sin trabones en hora pico.</p>
+            </article>
+            <article class="scrolly-step">
+              <span class="scrolly-step-num">03 · Protección</span>
+              <h3>Escudo automático</h3>
+              <p>Filtro activo que bloquea ataques antes de que lleguen a tus jugadores para mantener la partida estable.</p>
+            </article>
+            <article class="scrolly-step">
+              <span class="scrolly-step-num">04 · Alcance</span>
+              <h3>Conexión global sin lag</h3>
+              <p>Nodos ubicados en América y Europa para que cada jugador entre con la menor latencia posible.</p>
+            </article>
+          </div>
+
+          <div class="scrolly-stage-wrap">
+            <div class="scrolly-hud-top">
+              <span id="scrolly-phase-label">01 · Núcleo</span>
+              <span class="scrolly-hud-hint">Arrastra para girar</span>
+            </div>
+            <div class="scrolly-canvas-box">
+              <canvas id="scrolly-canvas" aria-label="Vista interactiva 3D de la arquitectura NGIEX CLOUD"></canvas>
+            </div>
+            <div class="scrolly-hud-bottom">
+              <div class="scrolly-pills" role="group" aria-label="Etapas de la vista 3D">
+                <button type="button" class="scrolly-pill is-active" data-scrolly-pill="0">01</button>
+                <button type="button" class="scrolly-pill" data-scrolly-pill="1">02</button>
+                <button type="button" class="scrolly-pill" data-scrolly-pill="2">03</button>
+                <button type="button" class="scrolly-pill" data-scrolly-pill="3">04</button>
+              </div>
+              <span class="scrolly-hud-tag">Vista 3D interactiva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes y Precios -->
+    <section class="section cloud-section" id="planes">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Planes y precios</h2>
+          </div>
+          <div class="tab-group" role="tablist" aria-label="Categorías NGIEX CLOUD">
+            <button type="button" class="tab-btn is-active" data-cloud-tab="games" role="tab" aria-selected="true">
+              Game Servers
+            </button>
+            <button type="button" class="tab-btn" data-cloud-tab="vps" role="tab" aria-selected="false">
+              VPS &amp; Dedicados
+            </button>
+            <button type="button" class="tab-btn" data-cloud-tab="private" role="tab" aria-selected="false">
+              Cloud Privada
+            </button>
+          </div>
+        </div>
+
+        <div class="cloud-meta-bar">
+          <p id="cloud-category-desc" class="cloud-desc">
+            Servidores rápidos, sin lag y listos para jugar.
+          </p>
+          <div class="game-tags" id="cloud-tags" aria-label="Compatibilidad">
+            <span class="tag">FiveM</span>
+            <span class="tag">Minecraft</span>
+            <span class="tag">Rust</span>
+            <span class="tag">Assetto Corsa</span>
+            <span class="tag">ARK</span>
+            <span class="tag">CS2</span>
+            <span class="tag">Palworld</span>
+          </div>
+        </div>
+
+        <div class="plans-grid" id="cloud-plans-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section" id="proceso">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Cómo funciona</h2>
+          </div>
+        </div>
+
+        <div class="services-3-grid process-3-grid">
+          <article class="process-step reveal">
+            <span class="step-idx">01</span>
+            <h3>Elige tu juego o uso</h3>
+            <p>Nos dices cuántos jugadores esperas o qué proyecto quieres correr y en qué región están tus usuarios.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="step-idx">02</span>
+            <h3>Preparamos tu servidor</h3>
+            <p>Asignamos procesador rápido, almacenamiento veloz y protección contra ataques desde el primer minuto.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="step-idx">03</span>
+            <h3>Entras a jugar o publicar</h3>
+            <p>Recibes acceso total a tu panel de control y soporte directo si necesitas ayuda o crecer de plan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes (Accessible Native Details Accordion) -->
+    <section class="section" id="preguntas" aria-labelledby="faq-cloud-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="faq-cloud-heading">Preguntas frecuentes</h2>
+          </div>
+        </div>
+
+        <div class="faq-list reveal">
+          <details>
+            <summary>¿En qué ubicaciones tienen servidores para evitar el lag?</summary>
+            <div class="faq-body">
+              <p>
+                Contamos con nodos en Norteamérica, Latinoamérica y Europa para que elijas el punto más cercano a tus jugadores y tengas el menor ping posible.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Incluyen protección contra ataques (DDoS)?</summary>
+            <div class="faq-body">
+              <p>
+                Sí, todos los planes incluyen protección automática para que tu servidor siga en línea incluso si intentan saturar la conexión.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Puedo subir o bajar de plan si crece mi comunidad?</summary>
+            <div class="faq-body">
+              <p>
+                Sí, puedes ampliar memoria, procesador o espacio en cualquier momento sin perder tus archivos, bases de datos ni configuraciones.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cotizador exclusivo NGIEX CLOUD -->
+    <section class="section quote-section" id="cotizar">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Cotiza tu servidor</h2>
+          </div>
+        </div>
+
+        <div class="quote-layout reveal">
+          <form class="quote-form" id="quote-form" novalidate>
+            <div class="field-row">
+              <div class="field-group">
+                <label for="cloud-category" class="field-label">Servicio</label>
+                <select id="cloud-category" class="field-input">
+                  <option value="Game Servers">Game Servers</option>
+                  <option value="VPS & Dedicados">VPS &amp; Dedicados</option>
+                  <option value="Cloud Privada">Cloud Privada</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="cloud-plan" class="field-label">Plan</label>
+                <select id="cloud-plan" class="field-input">
+                  <option value="NODE S (2 vCPU · 6 GB RAM · $14–$18/mes)">NODE S (2 vCPU · 6 GB · $14–$18/mes)</option>
+                  <option value="NODE M (4 vCPU · 12 GB RAM · $28–$35/mes)" selected>NODE M (4 vCPU · 12 GB · $28–$35/mes)</option>
+                  <option value="NODE L (6 vCPU · 24 GB RAM · $52–$65/mes)">NODE L (6 vCPU · 24 GB · $52–$65/mes)</option>
+                  <option value="DEDICATED (8-16 Cores · 64+ GB · $129+/mes)">DEDICATED (Hardware completo · $129+/mes)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <label for="cloud-workload" class="field-label">Juego o uso</label>
+                <select id="cloud-workload" class="field-input">
+                  <option value="FiveM (RP / Racing)">FiveM (RP / Racing)</option>
+                  <option value="Minecraft (Paper / Modded)">Minecraft (Paper / Modded)</option>
+                  <option value="Rust">Rust</option>
+                  <option value="Assetto Corsa">Assetto Corsa</option>
+                  <option value="ARK / CS2 / Palworld">ARK / CS2 / Palworld</option>
+                  <option value="Web / Bots / Base de datos">Web / Bots / Base de datos</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="cloud-region" class="field-label">Región</label>
+                <select id="cloud-region" class="field-input">
+                  <option value="Norteamérica">Norteamérica</option>
+                  <option value="Latinoamérica">Latinoamérica</option>
+                  <option value="Europa">Europa</option>
+                  <option value="Multi-región">Multi-región</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-block">
+              <span class="field-label">Extras (opcional)</span>
+              <div class="check-grid">
+                <label class="check-pill">
+                  <input type="checkbox" name="cloud-addon" value="Protección Anti-DDoS avanzada" />
+                  <span>Protección avanzada</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="cloud-addon" value="Instalación inicial" />
+                  <span>Instalación inicial</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="cloud-addon" value="Respaldos externos" />
+                  <span>Respaldos externos</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <label for="client-name" class="field-label">Tu nombre</label>
+                <input type="text" id="client-name" class="field-input" placeholder="Nombre o comunidad" />
+              </div>
+              <div class="field-group">
+                <label for="client-contact" class="field-label">Tu contacto</label>
+                <input type="text" id="client-contact" class="field-input" placeholder="WhatsApp, Discord o correo" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="project-notes" class="field-label">Cuéntanos tu idea</label>
+              <textarea
+                id="project-notes"
+                rows="3"
+                class="field-input"
+                placeholder="Cuántos jugadores esperas, mods o qué quieres montar..."
+              ></textarea>
+            </div>
+          </form>
+
+          <aside class="quote-summary-panel" aria-label="Resumen de tu cotización">
+            <div class="summary-header">
+              <span class="summary-tag">Resumen de tu solicitud</span>
+              <span class="summary-id">NGIEX Cloud</span>
+            </div>
+
+            <div class="summary-list" id="quote-preview"></div>
+
+            <div class="summary-actions">
+              <button type="button" class="btn btn-light-solid" id="copy-quote-btn">
+                Copiar resumen
+              </button>
+              <div class="summary-links">
+                <a id="whatsapp-link" class="btn btn-dark-outline" href="#" target="_blank" rel="noopener noreferrer">
+                  Enviar por WhatsApp
+                </a>
+                <a id="mailto-link" class="btn btn-dark-outline" href="#">
+                  Enviar por correo
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/ngiex-wordmark-light.svg" alt="NGIEX NETWORKS" class="footer-wordmark" loading="lazy" />
+        <p class="footer-tagline">NGIEX CLOUD — Servidores rápidos para juegos y nube.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <span class="footer-label">Divisiones</span>
+          <a href="index.html" data-transition="return-from-cloud">Menú principal</a>
+          <a href="#planes">Planes y precios</a>
+          <a href="customs.html" data-transition="push-left">NGIEX CUSTOMS (3D y Auto)</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">Contacto</span>
+          <a href="mailto:contacto@ngiexnetworks.com">contacto@ngiexnetworks.com</a>
+          <a href="#cotizar">Cotizar servidor</a>
+          <span class="footer-muted">@ngiex.cloud</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 NGIEX NETWORKS</span>
+      <span>NGIEX Cloud · Global</span>
+    </div>
+  </footer>
+
+      <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+        Resumen copiado
+      </div>
+    </div>
+  </div>
+
+  <script src="portal.js?v=13"></script>
+  <script src="vendor/three.min.js"></script>
+  <script src="scrolly3d.js?v=13"></script>
+  <script src="app.js?v=13"></script>
+  <script src="router.js?v=13"></script>
+</body>
+</html>

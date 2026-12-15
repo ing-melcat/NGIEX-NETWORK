@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGIEX NETWORKS — Cloud &amp; 3D Customs</title>
+  <meta
+    name="description"
+    content="NGIEX NETWORKS: Elige tu división — CLOUD (servidores para juegos y nube) o CUSTOMS (escaneo 3D, impresión, piezas automotrices y faros LED)."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/ngiex-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="portal.css?v=13" />
+</head>
+<body>
+  <div id="app-shell">
+    <div class="view-layer view-current view-portal" data-view="portal">
+      <main class="portal-stage" id="portal-stage" data-active="none" aria-label="Selector de división NGIEX NETWORKS">
+    <!-- Floating Frosted-Glass Brand Capsule -->
+    <header class="portal-plaque" aria-label="NGIEX NETWORKS">
+      <svg class="plaque-svg" viewBox="0 0 252 68" fill="none" role="img" aria-label="NGIEX NETWORKS">
+        <g stroke="currentColor" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter">
+          <path d="M38 38V10L62 38V10" />
+          <path d="M107 15.5C104.2 11.5 99.6 10 94 10C85.8 10 80 15.8 80 24C80 32.2 85.8 38 94 38C101.6 38 108 32.8 108 24.5H96" />
+          <path d="M126 10V38" />
+          <path d="M168 10H144V38H168" />
+          <path d="M144 24H163" />
+          <path d="M186 10L214 38" />
+          <path d="M186 38L196.5 27.5" />
+          <path d="M203.5 20.5L214 10" />
+        </g>
+        <text
+          x="128"
+          y="58"
+          text-anchor="middle"
+          fill="currentColor"
+          font-family="'Space Grotesk', 'Inter', sans-serif"
+          font-size="9.5"
+          font-weight="500"
+          letter-spacing="7.2"
+        >NETWORKS</text>
+      </svg>
+    </header>
+
+    <!-- Left Division: CLOUD -->
+    <a
+      href="cloud.html"
+      class="portal-pane portal-left"
+      data-side="left"
+      data-enter-dir="sweep-right"
+      aria-label="Entrar a CLOUD — Servidores para juegos y nube"
+    >
+      <div class="pane-media">
+        <img
+          src="assets/hero-cloud-hardware.jpg"
+          alt="Servidores rack de alto rendimiento NGIEX CLOUD"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="pane-scrim" aria-hidden="true"></div>
+      <div class="pane-content">
+        <h2 class="pane-title">CLOUD</h2>
+        <p class="pane-caption">Servidores para juegos y nube</p>
+        <span class="pane-cta">Explorar <span class="cta-arrow" aria-hidden="true">&rarr;</span></span>
+      </div>
+    </a>
+
+    <!-- Center Sweep Line & Friendly Circular Handle -->
+    <div class="portal-divider" id="portal-divider" aria-hidden="true">
+      <div class="divider-handle mono">
+        <span>&lsaquo;</span>
+        <span class="handle-bar"></span>
+        <span>&rsaquo;</span>
+      </div>
+    </div>
+
+    <!-- Right Division: CUSTOMS -->
+    <a
+      href="customs.html"
+      class="portal-pane portal-right"
+      data-side="right"
+      data-enter-dir="sweep-left"
+      aria-label="Entrar a CUSTOMS — Escaneo 3D, piezas y tuning"
+    >
+      <div class="portal-right-inner">
+        <div class="pane-media">
+          <img
+            src="assets/hero-customs-3d.jpg"
+            alt="Escaneo 3D de faro y piezas automotrices NGIEX CUSTOMS"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="pane-scrim" aria-hidden="true"></div>
+        <div class="pane-content">
+          <h2 class="pane-title">CUSTOMS</h2>
+          <p class="pane-caption">Escaneo 3D, piezas y tuning</p>
+          <span class="pane-cta">Explorar <span class="cta-arrow" aria-hidden="true">&rarr;</span></span>
+        </div>
+      </div>
+    </a>
+      </main>
+    </div>
+  </div>
+
+  <script src="portal.js?v=13"></script>
+  <script src="vendor/three.min.js"></script>
+  <script src="scrolly3d.js?v=13"></script>
+  <script src="app.js?v=13"></script>
+  <script src="router.js?v=13"></script>
+</body>
+</html>

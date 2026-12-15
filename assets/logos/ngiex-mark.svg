@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="NGIEX Architectural Mark">
+  <rect width="64" height="64" fill="#09090B" />
+  <path d="M16 16L48 48" stroke="#FAFAFA" stroke-width="4.5" stroke-linecap="square" />
+  <path d="M16 48L28.5 35.5" stroke="#FAFAFA" stroke-width="4.5" stroke-linecap="square" />
+  <path d="M35.5 28.5L48 16" stroke="#FAFAFA" stroke-width="4.5" stroke-linecap="square" />
+</svg>

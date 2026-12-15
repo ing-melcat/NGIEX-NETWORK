@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGIEX CUSTOMS — Escaneo 3D, Impresión y Tuning Automotriz</title>
+  <meta
+    name="description"
+    content="NGIEX CUSTOMS: Escaneo 3D de precisión, impresión 3D y piezas automotrices a medida en ASA, fibra de carbono, fibra de vidrio y faros LED."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/ngiex-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="portal.css?v=13" />
+</head>
+<body>
+  <div id="app-shell">
+    <div class="view-layer view-current view-division" data-view="customs">
+      <!-- Compact Single-Row Navbar -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="index.html" class="portal-back" data-transition="return-from-customs" aria-label="Volver al menú principal de NGIEX NETWORKS">
+          &larr; NGIEX
+        </a>
+        <a href="#top" class="division-wordmark" aria-current="page" aria-label="NGIEX CUSTOMS">
+          <span aria-hidden="true">NGIE<span class="sliced-x">X</span></span>
+          <span class="division-sub" aria-hidden="true">CUSTOMS</span>
+        </a>
+      </div>
+
+      <nav class="nav-desktop" aria-label="Navegación NGIEX CUSTOMS">
+        <a href="#servicios">Servicios</a>
+        <a href="#acabados">Acabados</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#galeria">Galería</a>
+        <a href="cloud.html" class="nav-switch" data-transition="push-right">Cloud &rarr;</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#cotizar" class="btn btn-primary btn-sm">Cotizar</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="index.html" class="mobile-link" data-transition="return-from-customs">&larr; Volver al menú principal</a>
+        <a href="#servicios" class="mobile-link">Servicios 3D y Auto</a>
+        <a href="#acabados" class="mobile-link">Acabados y Materiales</a>
+        <a href="#proceso" class="mobile-link">Cómo trabajamos</a>
+        <a href="#galeria" class="mobile-link">Galería</a>
+        <a href="cloud.html" class="mobile-link" data-transition="push-right">Ir a NGIEX CLOUD &rarr;</a>
+        <a href="#cotizar" class="btn btn-primary mobile-cta">Cotizar pieza</a>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- Hero NGIEX CUSTOMS -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid hero-split">
+          <div class="hero-main">
+            <h1 class="hero-title">Escaneo 3D y piezas a medida para tu auto.</h1>
+            <p class="hero-subtitle">
+              Medimos tu vehículo con escáner láser y fabricamos piezas, acabados y faros LED que encajan sin improvisar.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#acabados" class="btn btn-primary">Ver acabados &rarr;</a>
+              <a href="#cotizar" class="btn btn-outline">Cotizar</a>
+            </div>
+
+            <dl class="hero-mini-specs" aria-label="Capacidades principales">
+              <div>
+                <dt>Escaneo 3D</dt>
+                <dd>Ajuste exacto</dd>
+              </div>
+              <div>
+                <dt>Impresión 3D</dt>
+                <dd>ASA automotriz</dd>
+              </div>
+              <div>
+                <dt>Compuestos</dt>
+                <dd>Carbono y fibra</dd>
+              </div>
+              <div>
+                <dt>Óptica</dt>
+                <dd>Faros y luces LED</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-media-card">
+            <img
+              src="assets/hero-customs-3d.jpg"
+              alt="Escaneo 3D de alta precisión sobre faro y frente automotriz"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="section customs-section" id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Qué fabricamos</h2>
+          </div>
+        </div>
+
+        <div class="capabilities-grid">
+          <article class="cap-card reveal">
+            <span class="cap-num">01</span>
+            <h3>Escaneo 3D</h3>
+            <p>
+              Medimos tu auto o pieza con láser para diseñarla a la medida exacta.
+            </p>
+            <span class="cap-spec">Archivo 3D exacto</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <span class="cap-num">02</span>
+            <h3>Impresión 3D</h3>
+            <p>
+              Imprimimos piezas duraderas que resisten el sol y el calor del auto.
+            </p>
+            <span class="cap-spec">ASA · Nylon · Resina</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <span class="cap-num">03</span>
+            <h3>Piezas de auto y tuning</h3>
+            <p>
+              Creamos lips, difusores, ductos, molduras y soportes para tu modelo.
+            </p>
+            <span class="cap-spec">A la medida</span>
+          </article>
+
+          <article class="cap-card reveal">
+            <span class="cap-num">04</span>
+            <h3>Faros y luces LED</h3>
+            <p>
+              Personalizamos tus faros con proyectores LED más potentes y diseño limpio.
+            </p>
+            <span class="cap-spec">Faros · DRL · LED</span>
+          </article>
+        </div>
+
+        <!-- Interactive Material & Finish Explorer -->
+        <div class="material-explorer reveal" id="acabados">
+          <div class="explorer-top">
+            <div>
+              <h3 class="explorer-title">Elige el acabado ideal para tu pieza</h3>
+            </div>
+            <div class="material-tabs" role="tablist" aria-label="Técnicas y materiales automotrices">
+              <button type="button" class="mat-tab is-active" data-material="asa" role="tab" aria-selected="true">
+                ASA
+              </button>
+              <button type="button" class="mat-tab" data-material="carbono" role="tab" aria-selected="false">
+                Fibra de Carbono
+              </button>
+              <button type="button" class="mat-tab" data-material="frp" role="tab" aria-selected="false">
+                Fibra de Vidrio
+              </button>
+              <button type="button" class="mat-tab" data-material="led" role="tab" aria-selected="false">
+                Faros y LED
+              </button>
+            </div>
+          </div>
+
+          <div class="explorer-body" id="material-panel">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 3D Scrollytelling -->
+    <section class="section scrolly-section" id="experiencia-3d" data-scrolly-mode="customs">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Del láser a la pieza real</h2>
+          </div>
+        </div>
+
+        <div class="scrolly-layout">
+          <div class="scrolly-steps">
+            <article class="scrolly-step is-active">
+              <span class="scrolly-step-num">01 · Escaneo láser</span>
+              <h3>Medición exacta sobre tu auto</h3>
+              <p>Capturamos cada curva y espacio de tu defensa, faro o interior antes de diseñar nada.</p>
+            </article>
+            <article class="scrolly-step">
+              <span class="scrolly-step-num">02 · Modelado 3D</span>
+              <h3>Diseño con fijaciones originales</h3>
+              <p>Construimos la malla digital respetando los puntos exactos donde atornilla o ensambla la pieza.</p>
+            </article>
+            <article class="scrolly-step">
+              <span class="scrolly-step-num">03 · Fabricación</span>
+              <h3>Pieza sólida en ASA o Carbono</h3>
+              <p>Pasamos del archivo 3D a una pieza física resistente al sol, al calor y al uso diario en calle o pista.</p>
+            </article>
+            <article class="scrolly-step">
+              <span class="scrolly-step-num">04 · Óptica LED</span>
+              <h3>Firma de luz limpia</h3>
+              <p>Integramos proyectores y luz diurna blanca pura con sellado hermético y acabado OEM+.</p>
+            </article>
+          </div>
+
+          <div class="scrolly-stage-wrap">
+            <div class="scrolly-hud-top">
+              <span id="scrolly-phase-label">01 · Escaneo láser</span>
+              <span class="scrolly-hud-hint">Arrastra para girar</span>
+            </div>
+            <div class="scrolly-canvas-box">
+              <canvas id="scrolly-canvas" aria-label="Vista interactiva 3D del proceso de escaneo y fabricación"></canvas>
+            </div>
+            <div class="scrolly-hud-bottom">
+              <div class="scrolly-pills" role="group" aria-label="Etapas del proceso 3D">
+                <button type="button" class="scrolly-pill is-active" data-scrolly-pill="0">01</button>
+                <button type="button" class="scrolly-pill" data-scrolly-pill="1">02</button>
+                <button type="button" class="scrolly-pill" data-scrolly-pill="2">03</button>
+                <button type="button" class="scrolly-pill" data-scrolly-pill="3">04</button>
+              </div>
+              <span class="scrolly-hud-tag">Vista 3D interactiva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proceso y Galería -->
+    <section class="section process-section" id="proceso">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Cómo trabajamos</h2>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step reveal">
+            <span class="step-idx">01</span>
+            <h3>Escaneamos en 3D</h3>
+            <p>Capturamos la forma exacta de tu auto o de la pieza que necesitas replicar o mejorar.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="step-idx">02</span>
+            <h3>Diseñamos a medida</h3>
+            <p>Modelamos las fijaciones y líneas para que encaje limpio como pieza original.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="step-idx">03</span>
+            <h3>Fabricamos en el material</h3>
+            <p>Producimos en ASA, fibra de carbono, fibra de vidrio o armamos tus faros LED.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="step-idx">04</span>
+            <h3>Probamos y entregamos</h3>
+            <p>Revisamos el ajuste final, sellado y acabado antes de instalar o enviártelo.</p>
+          </article>
+        </div>
+
+        <div class="brand-gallery" id="galeria">
+          <figure class="gallery-card reveal">
+            <img
+              src="assets/ngiex-brand-mockup.jpg"
+              alt="Acabado en fibra de carbono y placa grabada NGIEX"
+              loading="lazy"
+            />
+            <figcaption>Acabados en carbono y aluminio</figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img
+              src="assets/hero-customs-3d.jpg"
+              alt="Escaneo 3D de faro y frente automotriz"
+              loading="lazy"
+            />
+            <figcaption>Escaneo 3D sobre pieza real</figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img
+              src="assets/ngiex-logo-primary.jpg"
+              alt="Identidad NGIEX NETWORKS"
+              loading="lazy"
+            />
+            <figcaption>Identidad NGIEX Customs</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes (Accessible Native Details Accordion) -->
+    <section class="section" id="preguntas" aria-labelledby="faq-customs-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="faq-customs-heading">Preguntas frecuentes</h2>
+          </div>
+        </div>
+
+        <div class="faq-list reveal">
+          <details>
+            <summary>¿Las piezas impresas en 3D aguantan el sol y el calor dentro o fuera del auto?</summary>
+            <div class="faq-body">
+              <p>
+                Sí. No usamos plásticos caseros como PLA; trabajamos con ASA automotriz, nylon con fibra y resinas técnicas diseñadas para soportar el sol y altas temperaturas sin deformarse.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Puedo enviarles mis faros o pedir piezas si estoy en otra ciudad?</summary>
+            <div class="faq-body">
+              <p>
+                Sí, hacemos atención local en taller y también recibimos faros o enviamos piezas terminadas por paquetería a todo el país.
+              </p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Cuánto tarda fabricar una pieza a la medida?</summary>
+            <div class="faq-body">
+              <p>
+                Depende del tamaño y acabado: piezas en ASA o LED suelen tomar de 3 a 14 días, mientras que piezas grandes en fibra de carbono o fibra de vidrio toman de 7 a 21 días.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cotizador exclusivo NGIEX CUSTOMS -->
+    <section class="section quote-section" id="cotizar">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Cotiza tu pieza o proyecto</h2>
+          </div>
+        </div>
+
+        <div class="quote-layout reveal">
+          <form class="quote-form" id="quote-form" novalidate>
+            <div class="field-row">
+              <div class="field-group">
+                <label for="customs-service" class="field-label">Servicio</label>
+                <select id="customs-service" class="field-input">
+                  <option value="Escaneo 3D + Fabricación de Pieza">Escaneo 3D + Fabricación de pieza</option>
+                  <option value="Solo Escaneo 3D">Solo Escaneo 3D</option>
+                  <option value="Impresión 3D">Impresión 3D</option>
+                  <option value="Tuning / Pieza exterior a medida">Tuning / Pieza exterior a medida</option>
+                  <option value="Faros y Luces LED">Faros y Luces LED</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="customs-delivery" class="field-label">Entrega</label>
+                <select id="customs-delivery" class="field-input">
+                  <option value="En taller local">En taller local</option>
+                  <option value="Envío nacional">Envío nacional</option>
+                  <option value="Archivo 3D digital">Archivo 3D digital</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="customs-vehicle" class="field-label">Tu auto o pieza</label>
+              <input
+                type="text"
+                id="customs-vehicle"
+                class="field-input"
+                placeholder="Ej. Nissan 350Z 2006 / Moldura tablero / Faro izquierdo"
+              />
+            </div>
+
+            <div class="form-block">
+              <span class="field-label">Acabado</span>
+              <div class="check-grid">
+                <label class="check-pill">
+                  <input type="checkbox" name="customs-finish" value="ASA Automotriz" checked />
+                  <span>ASA</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="customs-finish" value="Fibra de Carbono" />
+                  <span>Fibra de Carbono</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="customs-finish" value="Fibra de Vidrio (FRP)" />
+                  <span>Fibra de Vidrio</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="customs-finish" value="Faros / Luces LED" />
+                  <span>Faros y LED</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <label for="client-name" class="field-label">Tu nombre</label>
+                <input type="text" id="client-name" class="field-input" placeholder="Nombre o taller" />
+              </div>
+              <div class="field-group">
+                <label for="client-contact" class="field-label">Tu contacto</label>
+                <input type="text" id="client-contact" class="field-input" placeholder="WhatsApp o correo" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="project-notes" class="field-label">Cuéntanos tu idea</label>
+              <textarea
+                id="project-notes"
+                rows="3"
+                class="field-input"
+                placeholder="Qué pieza quieres hacer, acabado mate o brillo, medidas aproximadas..."
+              ></textarea>
+            </div>
+          </form>
+
+          <aside class="quote-summary-panel" aria-label="Resumen de tu cotización">
+            <div class="summary-header">
+              <span class="summary-tag">Resumen de tu solicitud</span>
+              <span class="summary-id">NGIEX Customs</span>
+            </div>
+
+            <div class="summary-list" id="quote-preview"></div>
+
+            <div class="summary-actions">
+              <button type="button" class="btn btn-light-solid" id="copy-quote-btn">
+                Copiar resumen
+              </button>
+              <div class="summary-links">
+                <a id="whatsapp-link" class="btn btn-dark-outline" href="#" target="_blank" rel="noopener noreferrer">
+                  Enviar por WhatsApp
+                </a>
+                <a id="mailto-link" class="btn btn-dark-outline" href="#">
+                  Enviar por correo
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/ngiex-wordmark-light.svg" alt="NGIEX NETWORKS" class="footer-wordmark" loading="lazy" />
+        <p class="footer-tagline">NGIEX CUSTOMS — Escaneo 3D, piezas de auto y tuning.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <span class="footer-label">Divisiones</span>
+          <a href="index.html" data-transition="return-from-customs">Menú principal</a>
+          <a href="#acabados">ASA · Carbono · FRP · LED</a>
+          <a href="cloud.html" data-transition="push-right">NGIEX CLOUD (Servidores)</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">Contacto</span>
+          <a href="mailto:contacto@ngiexnetworks.com">contacto@ngiexnetworks.com</a>
+          <a href="#cotizar">Cotizar pieza</a>
+          <span class="footer-muted">@ngiex.customs</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 NGIEX NETWORKS</span>
+      <span>NGIEX Customs · 3D y Auto</span>
+    </div>
+  </footer>
+
+      <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+        Resumen copiado
+      </div>
+    </div>
+  </div>
+
+  <script src="portal.js?v=13"></script>
+  <script src="vendor/three.min.js"></script>
+  <script src="scrolly3d.js?v=13"></script>
+  <script src="app.js?v=13"></script>
+  <script src="router.js?v=13"></script>
+</body>
+</html>
